@@ -1,20 +1,19 @@
 # Anas — Personal Portfolio
 
-Personal portfolio website for Anas, presenting websites, booking automation, and AI voice agents for small businesses such as HVAC companies, dental clinics, and restaurants.
+Portfolio website for Anas, offering websites, booking automation, and AI voice agents for small businesses such as HVAC companies, dental clinics, and restaurants.
 
-## Services and pricing
+**Live site:** https://anas-portfolio-murex.vercel.app
 
-- Website in 2 Days — $349
-- Automation — $399
-- AI Voice Agent — $349
-- Full System — $999
+## Demos
 
-Monthly fees, where applicable, are shown separately on the website.
+- **Summit Air** — a concept HVAC demo (not a real client) with after-hours AI voice-agent call scenarios and a booking widget.
+- **Brightpath Dental** — a concept dental clinic demo (not a real client) with AI receptionist call scenarios, an appointment booking widget, reminders/recall automation, and empty-chair missed-call math.
 
-## Demo note
+## Packages
 
-“Summit Air” is a concept demo created to show how an after-hours AI voice agent and booking flow could work for an HVAC business. It is not presented as a real client.
+- Website in 2 days: **$349**
+- Automation: **$399**
+- AI Voice Agent: **$349**
+- Full System: **$999**
 
-## Tech
-
-Static HTML site (`index.html`), deployed with Vercel.
+Use the Start a Project form on the live site to get in touch.
